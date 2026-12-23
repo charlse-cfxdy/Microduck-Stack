@@ -11,13 +11,13 @@
   <sub>MuJoCo 参考动作回放 · 左图为步行，右图为轮滑葫芦步。点击动图查看训练指南。</sub>
 </p>
 
-## 项目导航
+## 🧭 项目导航
 
-| 方向 | 项目与资料 |
+| 项目模块 | 仓库与资料 |
 | :---: | --- |
-| 硬件 | [**Microduck_hardware**](https://github.com/charlse-cfxdy/Microduck_hardware)　整机装配图、29 个 STL 模型，以及 IMU 与电源板、开关板的设计文件<br>[3D 打印件](https://github.com/charlse-cfxdy/Microduck_hardware/tree/main/3D%20Print) · [嘉立创 EDA 工程](https://github.com/charlse-cfxdy/Microduck_hardware/tree/main/PCB_Project) · [IMU 与电源板原理图](https://github.com/charlse-cfxdy/Microduck_hardware/blob/main/PCB_Project/IMU%26PWR_v1_1_SCH.pdf) |
-| 仿真 | [**Microduck_mjlab**](https://github.com/charlse-cfxdy/Microduck_mjlab)　基于 MuJoCo Warp 和 RSL-RL 的步行、轮滑、起身与动作跟踪训练<br>[环境安装](https://github.com/charlse-cfxdy/Microduck_mjlab/blob/main/docs/source/installation.rst) · [训练命令](https://github.com/charlse-cfxdy/Microduck_mjlab/blob/main/docs/microduck_cli.md) · [轮滑策略 CPU 验证](https://github.com/charlse-cfxdy/Microduck_mjlab/blob/main/sim2sim/microduck/README.md) |
-| 遥控 | [**Microduck_software**](https://github.com/charlse-cfxdy/Microduck_software)　安卓和网页控制台，支持遥控行走、查看姿态与电量、调试舵机和标定 IMU<br>[安卓版](https://github.com/charlse-cfxdy/Microduck_software#安卓版) · [网页版](https://github.com/charlse-cfxdy/Microduck_software#网页版) · [常见问题](https://github.com/charlse-cfxdy/Microduck_software#常见问题) |
+| 🛠️<br>**硬件设计** | [**Microduck_hardware**](https://github.com/charlse-cfxdy/Microduck_hardware)<br>查看整机装配图、29 个 STL 模型及两块电路板的嘉立创 EDA 工程<br>[3D 打印件](https://github.com/charlse-cfxdy/Microduck_hardware/tree/main/3D%20Print) · [PCB 工程](https://github.com/charlse-cfxdy/Microduck_hardware/tree/main/PCB_Project) · [原理图](https://github.com/charlse-cfxdy/Microduck_hardware/blob/main/PCB_Project/IMU%26PWR_v1_1_SCH.pdf) |
+| 🧠<br>**仿真训练** | [**Microduck_mjlab**](https://github.com/charlse-cfxdy/Microduck_mjlab)<br>用 MuJoCo Warp 和 RSL-RL 训练步行、轮滑、起身与动作跟踪策略<br>[环境安装](https://github.com/charlse-cfxdy/Microduck_mjlab/blob/main/docs/source/installation.rst) · [训练命令](https://github.com/charlse-cfxdy/Microduck_mjlab/blob/main/docs/microduck_cli.md) · [轮滑策略验证](https://github.com/charlse-cfxdy/Microduck_mjlab/blob/main/sim2sim/microduck/README.md) |
+| 🎮<br>**真机遥控** | [**Microduck_software**](https://github.com/charlse-cfxdy/Microduck_software)<br>用手机或电脑遥控小鸭，查看姿态与电量，调试舵机和标定 IMU<br>[安卓版](https://github.com/charlse-cfxdy/Microduck_software#安卓版) · [网页版](https://github.com/charlse-cfxdy/Microduck_software#网页版) · [常见问题](https://github.com/charlse-cfxdy/Microduck_software#常见问题) |
 
 ## 获取项目
 
