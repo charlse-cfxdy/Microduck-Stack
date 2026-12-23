@@ -1,0 +1,12 @@
+[submodule "Microduck_hardware"]
+	path = Microduck_hardware
+	url = https://github.com/charlse-cfxdy/Microduck_hardware.git
+	branch = main
+[submodule "Microduck_mjlab"]
+	path = Microduck_mjlab
+	url = https://github.com/charlse-cfxdy/Microduck_mjlab.git
+	branch = main
+[submodule "Microduck_software"]
+	path = Microduck_software
+	url = https://github.com/charlse-cfxdy/Microduck_software.git
+	branch = main
